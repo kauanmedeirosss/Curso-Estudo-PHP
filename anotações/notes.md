@@ -15,3 +15,11 @@
     * 2ª -> "Avisa" pro navegador conectar com outro servidor que tem os arquivos das fonts
     * 3ª -> Essa é a que efetivamente carrega a fonte que será usada
 
+* https://cssgenerator.org
+  - Site que auxilia na criação de elementos visuais
+
+## Extensões interessantes do VS Code
+* Material Icon Theme, de Philipp Kief
+  - Deixa os ícones dos arquivos mais bonitinhos na IDE, de acordo com o tipo do arquivo
+* Live Server (Five Server), de Yannick
+  - Atualiza o código conforme vai salvando (Ctrl + S) o arquivo
